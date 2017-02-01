@@ -1,10 +1,13 @@
 # Features
 
 <code>1. Title
+
     - User story: As a **[persona type]** on **[product or page]** I want to **[feature]** so that **[business value]**. </code>
 
 <code>2. Acceptance Criteria
+
     - Technical Criteria: Things that need to be true in order for this issue to be considered “Done”.
+
     - User Criteria: Things that need to be true in order for this feature to be considered “Done”. </code>
 
 <code>3. Dependencies </code>
