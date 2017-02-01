@@ -3,15 +3,15 @@
 
 ### 1. Title
 *  User story: As a **[persona type]** on **[product or page]** I want to **[feature]** so that **[business value]**. 
-1. Acceptance Criteria
+### 1. Acceptance Criteria
 *  Technical Criteria: Things that need to be true in order for this issue to be considered “Done”.
 *  User Criteria: Things that need to be true in order for this feature to be considered “Done”. 
-1. Dependencies
-1. Epic Label
+### 1. Dependencies
+### 1. Epic Label
 *  feat:
-1. 5. Milestone Labels
+### 1. 5. Milestone Labels
 *  2.0, 2.1 or 2.2 
-1. Estimate
+### 1. Estimate
 *  Fibonacci Scale
 
 
