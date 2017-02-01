@@ -21,8 +21,21 @@
          * type:
          * waffle:
 
-     Size: 1, 2, 3, 5, 8, 13, 20, 40, 100
-     Milestones: 2.0, 2.1, 2.2
+     Size: 
+         * 1
+         * 2
+         * 3
+         * 5
+         * 8
+         * 13
+         * 20
+         * 40
+         * 100
+
+     Milestones: 
+         * 2.0
+         * 2.1
+         * 2.2
 
 ### Sportshub Issues
 
