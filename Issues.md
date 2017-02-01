@@ -19,6 +19,14 @@
 *  Fibonacci Scale
 
 
+# Bugs
+ 
+<code>
+1. Title
+    - A detailed description of what is wrong.
+2. Reproduce steps:
+    - Clearly mention the steps to reproduce the bug.
+</code>
 
 # Bugs
  
