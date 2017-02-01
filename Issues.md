@@ -21,13 +21,12 @@
 
 # Bugs
  
-<code>
-1. Title
-    - A detailed description of what is wrong.
+<code>1. Title
+    - A detailed description of what is wrong.</code>
 
-2. Reproduce steps:
-    - Clearly mention the steps to reproduce the bug.
-</code>
+<code>2. Reproduce steps:
+    - Clearly mention the steps to reproduce the bug.</code>
+
 
 # Bugs
  
