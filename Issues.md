@@ -2,7 +2,7 @@
 
 
 1. Title
-1. User story: As a **[persona type]** on **[product or page]** I want to **[feature]** so that **[business value]**. 
+1. * User story: As a **[persona type]** on **[product or page]** I want to **[feature]** so that **[business value]**. 
 1. Acceptance Criteria
 1. Technical Criteria: Things that need to be true in order for this issue to be considered “Done”.
 1. User Criteria: Things that need to be true in order for this feature to be considered “Done”. 
