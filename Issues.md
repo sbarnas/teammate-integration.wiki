@@ -16,11 +16,9 @@
     - feat: </code>
 
 <code>5. Milestone Labels
-
     - 2.0, 2.1 or 2.2 </code>
 
 <code>6. Estimate
-
     - Fibonacci Scale </code>
 
 
