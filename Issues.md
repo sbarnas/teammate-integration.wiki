@@ -1,7 +1,7 @@
 # Features
 
 
-1. Title
+### 1. Title
 *  User story: As a **[persona type]** on **[product or page]** I want to **[feature]** so that **[business value]**. 
 1. Acceptance Criteria
 *  Technical Criteria: Things that need to be true in order for this issue to be considered “Done”.
