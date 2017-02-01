@@ -1,5 +1,5 @@
-## /track-3
-### An aggregate of the repositories below. 
+### /track-3
+An aggregate of the repositories below. 
 
 ### Sportshub Issues
      
@@ -7,12 +7,12 @@
 
 ### API Issues
 
-     <code> /api
+     /api
 
 ### Onboarding Issues
 
-     <code> /onboarding
+     /onboarding
 
 ### Provisioning Issues
 
-     <code> /provisioning
+     /provisioning
