@@ -5,7 +5,7 @@
      * comp:
      * bug:
      * feat:
-        * flag:
+     - flag:
         * P1: high priority
         * P5: low priority
         * plugin:
