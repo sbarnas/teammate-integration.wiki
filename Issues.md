@@ -2,24 +2,27 @@
 
 <code>1. Title
 
-    - User story: As a **[persona type]** on **[product or page]** I want to **[feature]** so that **[business value]**. </code>
+    - User story: As a **[persona type]** on **[product or page]** I want to **[feature]** so that **[business value]**.
 
 <code>2. Acceptance Criteria
 
     - Technical Criteria: Things that need to be true in order for this issue to be considered “Done”.
 
-    - User Criteria: Things that need to be true in order for this feature to be considered “Done”. </code>
+    - User Criteria: Things that need to be true in order for this feature to be considered “Done”.
 
-<code>3. Dependencies </code>
+<code>3. Dependencies
 
 <code>4. Epic Label 
-    - feat: </code>
+
+    - feat:
 
 <code>5. Milestone Labels
-    - 2.0, 2.1 or 2.2 </code>
+
+    - 2.0, 2.1 or 2.2
 
 <code>6. Estimate
-    - Fibonacci Scale </code>
+
+    - Fibonacci Scale
 
 
 # Bugs
