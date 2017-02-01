@@ -40,7 +40,7 @@
 ### Sportshub Issues
 
      /sportshub
-Something    
+     Something    
 
 
 ### API Issues
