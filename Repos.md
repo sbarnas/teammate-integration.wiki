@@ -1,11 +1,11 @@
 ### /track-3 is an aggregate of the repositories listed below. 
 
      Labels: 
-     * action:
+*    action:
 * comp:
-         * bug:
-         * feat:
-         * flag:
+* bug:
+* feat:
+* flag:
          * P1: high priority
          * P5: low priority
          * plugin:
