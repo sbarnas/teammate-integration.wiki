@@ -1,6 +1,5 @@
 ## /track-3
-
-     ### An aggregate of the repositories below. 
+### An aggregate of the repositories below. 
 
 ### Sportshub Issues
      
