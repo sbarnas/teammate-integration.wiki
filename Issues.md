@@ -22,13 +22,13 @@
 
 # Bugs
  
-- ### 1. Title
+### 1. Title
     - A detailed description of what is wrong.
-- ### 2. Reproduce steps:
+### 2. Reproduce steps:
     - Clearly mention the steps to reproduce the bug.
-- ### 3. Expected result: 
+### 3. Expected result: 
     - How the application should behave on the above-mentioned steps.
-- ### 4. Actual result: 
+### 4. Actual result: 
     - What is the actual result of running the above steps i.e. the bug behavior.
-- ### 5. Label
+### 5. Label
     - type: bug
