@@ -1,6 +1,6 @@
 # Features
 ### 1. Title
-    - User story: As a [persona type] on [product or page] I want to [feature] so that [business value]. 
+User story: As a [persona type] on [product or page] I want to [feature] so that [business value]. 
 ### 2. Acceptance Criteria
     - Technical Criteria: Things that need to be true in order for this issue to be considered “Done”.
     - User Criteria: Things that need to be true in order for this feature to be considered “Done”. 
