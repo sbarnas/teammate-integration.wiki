@@ -1,4 +1,4 @@
-# Features
+- # Features
 ### 1. Title
 User story: As a [persona type] on [product or page] I want to [feature] so that [business value]. 
 ### 2. Acceptance Criteria
