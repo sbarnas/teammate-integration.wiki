@@ -1,5 +1,4 @@
-### /track-3
-An aggregate of the repositories below. 
+### /track-3 is an aggregate of the repositories listed below. 
 
 ### Sportshub Issues
      
