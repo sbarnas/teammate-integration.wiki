@@ -4,7 +4,7 @@
 
 ### Sportshub Issues
      
-     <code> /sportshub 
+      /sportshub 
 
 ### API Issues
 
