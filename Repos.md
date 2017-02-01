@@ -1,8 +1,8 @@
 ### /track-3 is an aggregate of the repositories listed below. 
 
      Labels: 
-         * action:
-         * comp:
+     * action:
+* comp:
          * bug:
          * feat:
          * flag:
