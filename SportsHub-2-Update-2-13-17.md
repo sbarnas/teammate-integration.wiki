@@ -1,4 +1,4 @@
-Completed:
+# Completed:
 + Single Sign On
    Status: The SH1 VNN bar has been updated with the WP editing bar which now includes VNN Apps.
 
@@ -8,7 +8,7 @@ Completed:
 + UI Refresh
    Status: Completed. Schools can choose either a basic or customized theme
 
-Prioritized Product Enhancements:
+# Prioritized Product Enhancements:
 + Social Sync
    Status: We are facebook approved
 
