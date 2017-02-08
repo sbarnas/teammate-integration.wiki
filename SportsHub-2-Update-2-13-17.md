@@ -18,7 +18,7 @@
 + Forms
    Status: Being scoped
 
-Ongoing Tasks
+#Ongoing Tasks
 + Onboarding / Sitebuild
     Status: Working on backend stuff for purchasing domains.
 
